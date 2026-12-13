@@ -29,7 +29,7 @@ images=()
 repobase="${REPOBASE:-ghcr.io/nethserver}"
 # Configure the image name
 reponame="dokuwiki"
-dokuwiki_image="docker.io/dokuwiki/dokuwiki:2026-07-14c@sha256:5d9eba8edb0c31c39c55efeb9d066bc5cb0e845024147c3eeb9bc63baf153b1f"
+dokuwiki_image="docker.io/dokuwiki/dokuwiki:2026-07-14d@sha256:d040067307f5f672c8f1ae0bc141775ee7538210d1c05bfe3b14ec6e696b9168"
 
 # Extract the upstream version from the image tag, to set it in the metadata
 dokuwiki_upstream_version="${dokuwiki_image%@*}"
